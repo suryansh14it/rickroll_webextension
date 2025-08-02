@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Rickroll Redirector",
+  "version": "1.0",
+  "description": "Rickrolls you if you search for 'rickroll' on Google.",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["*://www.google.com/*"],
+  "action": {
+    "default_title": "Rickroll Redirector"
+  },
+  "declarative_net_request": {
+    "rule_resources": [{
+      "id": "ruleset_1",
+      "enabled": true,
+      "path": "rules.json"
+    }]
+  }
+}

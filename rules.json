@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      }
+    },
+    "condition": {
+      "urlFilter": "q=rickroll",
+      "resourceTypes": ["main_frame"]
+    }
+  }
+]
